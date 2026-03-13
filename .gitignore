@@ -131,6 +131,10 @@ __pypackages__/
 celerybeat-schedule
 celerybeat.pid
 
+# Ignore subtitles, and setting files
+*.srt
+glossary.json
+
 # SageMath parsed files
 *.sage.py
 
